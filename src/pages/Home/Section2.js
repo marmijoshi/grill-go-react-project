@@ -1,28 +1,28 @@
+//src/pages/Home/Section2.js : About Section
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import Pizza from "../../assets/about/pizza.png";
+import Burger from "../../assets/about/burger.png";
 import Salad from "../../assets/about/salad.png";
 import Delivery from "../../assets/about/delivery-bike.png";
 
 // Mock Data Cards
 const mockData = [
   {
-    image: Pizza,
-    title: "Original",
-    paragraph: `Porta semper lacus cursus, feugiat primis ultrice a ligula risus auctor an tempus feugiat dolor lacinia cubilia curae integer orci congue and metus integer primis in integer metus`,
+    image: Burger,
+    title: "Original Recipes",
+    paragraph: `Crafted with authentic Indian spices and traditional cooking techniques, our burgers bring together the best of both worlds - classic comfort food with a desi twist that you'll love.`,
   },
   {
     image: Salad,
-    title: "Qualty Foods",
-    paragraph: `Porta semper lacus cursus, feugiat primis ultrice a ligula risus auctor an tempus feugiat dolor lacinia cubilia curae integer orci congue and metus integer primis in integer metus`,
+    title: "Quality Food",
+    paragraph: `We source only the freshest ingredients from local farmers and trusted suppliers. Every burger is made to order with premium quality meats, fresh vegetables, and our secret blend of spices.`,
   },
   {
     image: Delivery,
     title: "Fastest Delivery",
-    paragraph: `Porta semper lacus cursus, feugiat primis ultrice a ligula risus auctor an tempus feugiat dolor lacinia cubilia curae integer orci congue and metus integer primis in integer metus`,
+    paragraph: `Craving our burgers? We've got you covered! With our efficient delivery network across Mumbai, Jamnagar, and Indore, enjoy hot and fresh burgers delivered to your doorstep in 30 minutes or less.`,
   },
-  // Add more mock data objects as needed
 ];
 
 function Section2() {
@@ -34,11 +34,12 @@ function Section2() {
             <Col lg={{ span: 8, offset: 2 }} className="text-center">
               <h2>The burger tastes better when you eat it with your family</h2>
               <p>
-                Porta semper lacus cursus, feugiat primis ultrice a ligula risus
-                auctor an tempus feugiat dolor lacinia cubilia curae integer
-                orci congue and metus integer primis in integer metus
+                At Grill Go, we believe food brings people together. Every burger we make 
+                is crafted with love, using recipes passed down through generations and infused 
+                with authentic Indian flavors. Whether it's a quick lunch, family dinner, or 
+                late-night craving, we're here to serve you happiness on a bun.
               </p>
-              <Link to="/" className="btn order-now btn_red">
+              <Link to="/menu" className="btn order-now btn_red">
                 Explore Full Menu
               </Link>
             </Col>

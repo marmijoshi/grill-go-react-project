@@ -1,3 +1,4 @@
+// src/pages/Home/Section5.js : Download App and Brands Section
 import React from "react";
 import { Container, Row, Col, Carousel } from "react-bootstrap";
 import { Link } from "react-router-dom";
@@ -20,30 +21,31 @@ function Section5() {
         <Container>
           <Row className="align-items-center">
             <Col lg={6} className="text-center text-lg-start mb-5 mb-lg-0">
-              <h4>Download mobile App and</h4>
+              <h4>Download our mobile app and</h4>
               <h2>save up to 20%</h2>
               <p>
-                Aliquam a augue suscipit, luctus neque purus ipsum and neque
-                dolor primis libero tempus, blandit varius
+                Get exclusive app-only deals, track your orders in real-time, and enjoy 
+                faster checkout. Plus, earn reward points on every order that you can 
+                redeem for free burgers and exciting offers!
               </p>
               <Link to="/">
                 <img
                   src={storeIOS}
-                  alt="IOS"
+                  alt="Download on App Store"
                   className="img-fluid me-3 store"
                 />
               </Link>
               <Link to="/">
                 <img
                   src={storeGoogle}
-                  alt="Android"
+                  alt="Get it on Google Play"
                   className="img-fluid me-3 store"
                 />
               </Link>
             </Col>
 
             <Col lg={6}>
-              <img src={DownloadImage} alt="e-shop" className="img-fluid" />
+              <img src={DownloadImage} alt="Grill Go App" className="img-fluid" />
             </Col>
           </Row>
         </Container>

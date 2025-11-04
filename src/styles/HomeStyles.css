@@ -1,3 +1,5 @@
+/* src/styles/HomeStyles.css */
+
 /* Home Hero 1.0 */
 .hero_section {
     position: relative;
@@ -185,6 +187,23 @@
 .menu_section .ads_box a {
     margin-top: 15px;
     font-size: 18px;
+}
+
+.menu_section .card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.menu_section .card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.menu_section .card-text {
+    color: var(--grey);
+    font-size: 15px;
+    flex: 1;
+    min-height: 60px;
 }
 
 /* Home Promotion 4.0 */

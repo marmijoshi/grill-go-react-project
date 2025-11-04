@@ -1,4 +1,4 @@
-import React from "react";
+// src/pages/Home/Home.js : Home Page
 import Layout from "../../components/Layouts/Layout";
 import "../../styles/HomeStyles.css";
 import Section1 from "./Section1";

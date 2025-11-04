@@ -1,3 +1,4 @@
+//src/pages/Home/Section1.js : Hero Section
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import Burger from "../../assets/hero/hero-2.png";
@@ -22,14 +23,15 @@ function Section1() {
 
           <Col lg={5}>
             <div className="hero_text text-center">
-              <h1 className="text-white">New Burger</h1>
-              <h2 className="text-white">With Onion</h2>
+              <h1 className="text-white">Mumbai Masala</h1>
+              <h2 className="text-white">Special Burger</h2>
               <p className="text-white pt-2 pb-4">
-                Feugiat primis ligula risus auctor laoreet augue egestas mauris
-                viverra tortor in iaculis pretium at magna mauris ipsum primis
-                rhoncus feugiat
+                Experience the authentic taste of Mumbai street food in every bite. 
+                Our signature Masala Burger features a crispy aloo tikki patty, 
+                topped with tangy tamarind chutney, fresh onions, and crunchy sev. 
+                A perfect fusion of traditional flavors and modern comfort food!
               </p>
-              <Link to="/" className="btn order-now">
+              <Link to="/menu" className="btn order-now">
                 Order Now
               </Link>
             </div>

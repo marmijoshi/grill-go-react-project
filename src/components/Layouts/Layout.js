@@ -1,4 +1,5 @@
-import React, { Children } from 'react';
+// src/components/Layouts/Layout.js
+import React from 'react';
 import Header from "./Header";
 import Footer from "./Footer";
 

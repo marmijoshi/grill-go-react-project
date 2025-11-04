@@ -1,11 +1,18 @@
-import React, { useState } from "react";
+// src/components/Layouts/Header.js
+import React, { useState, useEffect } from "react";
 import { Container, Nav, Navbar } from "react-bootstrap";
 import "../../styles/HeaderStyle.css";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import Logo from "../../assets/logo/logo.png";
+import { useCart } from "../../contexts/CartContext";
 
 function Header() {
-  const [nav, setNav] = useState();
+  const [nav, setNav] = useState(false);
+  const { getTotalItems } = useCart();
+  const location = useLocation();
+  
+  // Check if we're on home page
+  const isHomePage = location.pathname === "/";
 
   // Scroll Navbar
   const changeValueOnScroll = () => {
@@ -13,14 +20,17 @@ function Header() {
     scrollValue > 100 ? setNav(true) : setNav(false);
   };
 
-  window.addEventListener("scroll", changeValueOnScroll);
+  useEffect(() => {
+    window.addEventListener("scroll", changeValueOnScroll);
+    return () => window.removeEventListener("scroll", changeValueOnScroll);
+  }, []);
 
   return (
     <header>
       <Navbar
         collapseOnSelect
         expand="lg"
-        className={`${nav === true ? "sticky" : ""}`}
+        className={`${!isHomePage ? "navbar-solid" : ""} ${nav === true ? "sticky" : ""}`}
       >
         <Container>
           <Navbar.Brand href="#home">
@@ -49,10 +59,12 @@ function Header() {
               <Nav.Link as={Link} to="/contact">
                 Contact
               </Nav.Link>
-              <Nav.Link as={Link} to="/">
+              <Nav.Link as={Link} to="/cart">
                 <div className="cart">
-                  <i class="bi bi-bag fs-5"></i>
-                  <em className="roundpoint">2</em>
+                  <i className="bi bi-bag fs-5"></i>
+                  {getTotalItems() > 0 && (
+                    <em className="roundpoint">{getTotalItems()}</em>
+                  )}
                 </div>
               </Nav.Link>
             </Nav>

@@ -1,0 +1,314 @@
+/* src/styles/AboutStyle.css */
+
+/* About Hero Section */
+.about_hero {
+  padding-top: 200px;
+  padding-bottom: 100px;
+  background: linear-gradient(rgba(100, 47, 33, 0.85), rgba(100, 47, 33, 0.85)),
+    url("../assets/hero/hero-1.jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+}
+
+.about_hero h1 {
+  font-size: 5rem;
+  color: var(--white);
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.about_hero .hero_tagline {
+  font-size: 1.125rem;
+  color: var(--yellow);
+  font-weight: 300;
+  font-family: var(--roboto-font);
+  letter-spacing: 0.3px;
+}
+
+/* Our Story Section */
+.our_story {
+  padding: 100px 0;
+  background-color: var(--white);
+}
+
+.story_image {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.story_image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.story_content h2 {
+  font-size: 3.5rem;
+  color: var(--light-red);
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.story_content p {
+  font-size: 1.125rem;
+  color: var(--grey);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* Values Section */
+.our_values {
+  padding: 100px 0;
+  background-color: var(--yellow);
+}
+
+.our_values h2 {
+  font-size: 3.5rem;
+  color: var(--bg-coffee);
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.our_values .section_subtitle {
+  font-size: 1.125rem;
+  color: var(--brown);
+  margin-bottom: 50px;
+}
+
+.value_card {
+  background: transparent;
+  padding: 40px 20px;
+  border-radius: 0;
+  transition: transform 0.3s ease;
+  height: 100%;
+  box-shadow: none;
+  border: none;
+}
+
+.value_card:hover {
+  transform: translateY(-5px);
+}
+
+.value_icon {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 30px;
+}
+
+.value_icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.value_card h4 {
+  font-size: 1.625rem;
+  color: var(--bg-coffee);
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.value_card p {
+  font-size: 1rem;
+  color: var(--brown);
+  line-height: 1.7;
+}
+
+/* Team Section */
+.our_team {
+  padding: 100px 0;
+  background: url("../assets/about/about-1.jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.our_team::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.92);
+  z-index: 1;
+}
+
+.our_team .container {
+  position: relative;
+  z-index: 2;
+}
+
+.our_team h2 {
+  font-size: 3.5rem;
+  color: var(--light-red);
+  margin-bottom: 15px;
+  font-weight: 700;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.our_team .section_subtitle {
+  font-size: 1.125rem;
+  color: var(--grey);
+  margin-bottom: 50px;
+}
+
+.team_card {
+  padding: 40px 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.team_card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.team_image {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 25px;
+  overflow: hidden;
+}
+
+.team_image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 5px solid var(--yellow);
+}
+
+.team_card h5 {
+  font-size: 1.5rem;
+  color: var(--light-black);
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.team_card .role {
+  font-size: 1rem;
+  color: var(--light-red);
+  margin-bottom: 15px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-family: var(--oswald-font);
+}
+
+.team_card .bio {
+  font-size: 0.95rem;
+  color: var(--grey);
+  line-height: 1.6;
+}
+
+/* CTA Section */
+.about_cta {
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../assets/footer/banner-1.jpg") no-repeat center center;
+  background-size: cover;
+  background-attachment: fixed;
+  text-align: center;
+}
+
+.about_cta h2 {
+  font-size: 4rem;
+  color: var(--white);
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-family: var(--oswald-font);
+  text-transform: uppercase;
+}
+
+.about_cta p {
+  font-size: 1.5rem;
+  color: var(--yellow);
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .about_hero {
+    padding-top: 170px;
+    padding-bottom: 70px;
+  }
+
+  .about_hero h1 {
+    font-size: 3.5rem;
+  }
+
+  .our_story,
+  .our_values,
+  .our_team,
+  .about_cta {
+    padding: 80px 0;
+  }
+
+  .story_content h2,
+  .our_values h2,
+  .our_team h2 {
+    font-size: 2.8rem;
+  }
+
+  .about_cta h2 {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about_hero {
+    padding-top: 150px;
+    padding-bottom: 60px;
+  }
+
+  .about_hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .about_hero .hero_tagline {
+    font-size: 1.2rem;
+  }
+
+  .our_story,
+  .our_values,
+  .our_team,
+  .about_cta {
+    padding: 60px 0;
+  }
+
+  .story_content h2,
+  .our_values h2,
+  .our_team h2 {
+    font-size: 2.2rem;
+  }
+
+  .about_cta h2 {
+    font-size: 2.2rem;
+  }
+
+  .about_cta p {
+    font-size: 1.2rem;
+  }
+
+  .value_card,
+  .team_card {
+    margin-bottom: 30px;
+  }
+}
